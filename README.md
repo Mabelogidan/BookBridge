@@ -120,7 +120,7 @@ New books keep arriving, too. In April 2026, UBEC said it had supplied over seve
 
 The long-term win is bigger still. UNESCO estimates that if a textbook lasts three years instead of one, its yearly cost per pupil falls by more than two-thirds.
 
-**In a pilot, we'd measure:** how many books get passed on, how much of each book list is found nearby, how much each family saves, how many years each copy stays in use (the number the government's policy cares about), and the carbon avoided (books passed on × 2.7 kg).
+**In a pilot, we'd measure:** how many books get passed on, how much of each book list is found nearby, how much each family saves, how many years each copy stays in use (the number the government's policy cares about), and the carbon avoided (books passed on × 2.7 kg, our lowest estimate).
 
 **How sure are we?**
 
