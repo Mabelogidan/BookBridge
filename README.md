@@ -166,5 +166,7 @@ jupyter lab notebooks/bookbridge_analysis.ipynb
 ```
 To refresh the data, run the `fetch_*.py` scripts in `scripts/` to download the raw files, then `build_panel.py` and `merge_sources.py` to rebuild `data/processed/`.
 
+**Run or deploy the app:** see [app/README.md](app/README.md). To run it locally: `cd app`, `npm install`, `npm run dev`. It is deployed on Vercel with the root directory set to `app`, and needs no API keys.
+
 ## Team
 **Ugochukwu** (pitch and lead) · **Mabel** (data and repository) · **Sowande** (app and demo)
