@@ -107,20 +107,26 @@ It comes down to one idea: **every book that gets passed on is a book nobody has
 | Every book passed on | Roughly | Where the number comes from |
 | --- | --- | --- |
 | Money a family keeps | **N6,000 (US$4.50)** | The real N62,000 list covered about 10 books, so about N6,200 a book ([Daily Trust, 2025](https://dailytrust.com/schools-resume-amid-biting-economy/)) |
-| Carbon not released | **2.7 kg CO2e** | A peer-reviewed study found it takes 2.71 kg CO2e to make and print one paperback ([Wells et al., *Journal of Industrial Ecology*, 2012](https://ideas.repec.org/a/bla/inecol/v16y2012i2p212-222.html)) |
+| Carbon not released | **at least 2.7 kg CO2e** | The lowest of three estimates we found: 2.7 kg for a paperback ([Wells et al., *Journal of Industrial Ecology*, 2012](https://ideas.repec.org/a/bla/inecol/v16y2012i2p212-222.html)), about 3 kg for the average US book ([US book industry report, via Book Riot](https://bookriot.com/carbon-footprint-of-publishing/)) and about 5.8 kg for a college textbook ([Boise State researchers, via The Chronicle of Higher Education](https://www.chronicle.com/article/Can-E-Textbooks-Help-Save-the/134680/)) |
 
 Here's what that could add up to. These are **scenarios, not results**. A pilot is how we'd find the real numbers.
 
 | Scenario | What we assumed | Books not reprinted | Carbon avoided | Money saved |
 | --- | --- | --- | --- | --- |
 | One school | 1,000 pupils, 10 books each, half passed on to the next class | 5,000 a year | about 13.5 tonnes CO2e | about N31 million (US$22,500), kept by families |
-| Nigeria's public schools | UBEC handed out about 129 million textbooks over five years (2010–2014), about 26 million a year ([Daily Trust](https://dailytrust.com/ubec-distributes-129m-textbooks-to-pupils/)). BookBridge keeps 1 in 10 in use for one extra year | about 2.6 million a year | about 7,000 tonnes CO2e a year | Money the government and donors can spend on books for schools that have none |
+| Nigeria's basic schools | 47 million children are enrolled in basic education ([UBEC's 2022 audit, via Tribune](https://tribuneonlineng.com/47-million-pupils-now-enrolled-for-basic-education-in-nigeria-ubec/)). Just 1 in 10 of them gets one book passed on each year | about 4.7 million a year | about 12,700 tonnes CO2e a year | about N7 billion to N23 billion, at N1,500 to N5,000 a book |
+
+New books keep arriving, too. In April 2026, UBEC said it had supplied over seven million core textbooks to pupils across the country ([Gazette](https://gazettengr.com/?p=463160)). Every one of those that gets passed on, instead of sitting on a shelf, goes further.
 
 The long-term win is bigger still. UNESCO estimates that if a textbook lasts three years instead of one, its yearly cost per pupil falls by more than two-thirds.
 
 **In a pilot, we'd measure:** how many books get passed on, how much of each book list is found nearby, how much each family saves, how many years each copy stays in use (the number the government's policy cares about), and the carbon avoided (books passed on × 2.7 kg).
 
-**A word of caution on these numbers:** the carbon figure comes from one North American study, and Nigerian textbooks may be heavier or lighter. The N6,000 is an average from one real list, and prices change by school, state and title. The national scenario uses UBEC's 2010–2014 total because it's the most recent one we could find.
+**How sure are we?**
+
+- **Carbon:** we use 2.7 kg because it's the lowest of the three estimates, so the real saving per textbook is probably higher. None of the studies is African, though, and a Nigerian study would make this firmer.
+- **Money:** the N6,000 comes from one real list in 2025. In 2026, Leadership's own market checks put locally made primary textbooks at N1,500 to N5,000 a copy, and some private-school book packages at N60,000 to N80,000 or more ([Leadership, 2026](https://leadership.ng/?p=664921)). So the saving per book is smaller for public-school families and bigger for private ones. That's why the national scenario uses N1,500 to N5,000.
+- **The national scenario** uses UBEC's 2022 audit, the latest national pupil count we found.
 
 ## 8. Who else is working on this
 
