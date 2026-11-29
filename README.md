@@ -35,7 +35,7 @@ In 2021, 73% of all Nigerian children finished primary school, against only 34% 
 ![Chart C](charts/C_poorest_gap_africa.png)
 Nigeria has the third-biggest gap in Africa (about 39 points), behind Angola and Cameroon, which is why reusable books matter most for the poorest families.
 
-The charts were built in Power BI from `powerbi/BookBridge_PowerBI_data.xlsx`. `scripts/make_charts.py` rebuilds the same charts in Python.
+The charts were built in Power BI from `powerbi/BookBridge_PowerBI_data.xlsx`
 
 ## Sources
 - **Hackathon data:** four Our World in Data files in `data/hackathon/` (enrolment by gender, out-of-school children, learning-adjusted years of school, adult education share).
@@ -75,7 +75,7 @@ charts/     the three charts (A, B, C)
 data/       hackathon files, UNESCO and World Bank data (see data/README.md)
 docs/       pitch deck PDF
 powerbi/    Power BI file and the data behind the charts
-scripts/    data download scripts and make_charts.py
+scripts/    data download scripts 
 ```
 
 ## Team
