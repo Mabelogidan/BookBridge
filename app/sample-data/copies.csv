@@ -1,0 +1,15 @@
+copy_id,title,class,holder_type,holder_id,condition,years_left,status
+C001,Mathematics 5,Primary 5,school,S1,good,3,available
+C002,Mathematics 5,Primary 5,school,S1,fair,2,available
+C003,English Studies 5,Primary 5,family,F1,good,3,available
+C004,Basic Science 5,Primary 5,school,S2,good,3,available
+C005,Social Studies 5,Primary 5,family,F2,fair,2,available
+C006,Civic Education 5,Primary 5,family,F3,good,3,available
+C007,Cultural and Creative Arts 5,Primary 5,school,S3,fair,2,available
+C008,Home Economics 5,Primary 5,family,F5,good,3,available
+C009,Basic Science 5,Primary 5,family,F6,poor,1,available
+C010,Mathematics 6,Primary 6,school,S1,good,3,available
+C011,English Studies 6,Primary 6,family,F4,fair,2,available
+C012,Basic Science 6,Primary 6,school,S2,good,3,available
+C013,Social Studies 4,Primary 4,family,F7,good,3,available
+C014,Mathematics 4,Primary 4,school,S3,fair,2,available

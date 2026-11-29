@@ -1,0 +1,410 @@
+{
+  "note": "ALL DATA IS MADE UP FOR THE BOOKBRIDGE DEMO",
+  "schools": [
+    {
+      "id": "S1",
+      "name": "Sunrise Primary School (demo)",
+      "type": "public",
+      "lat": 10.5428,
+      "lng": 7.4472
+    },
+    {
+      "id": "S2",
+      "name": "Riverside Primary School (demo)",
+      "type": "public",
+      "lat": 10.5531,
+      "lng": 7.4605
+    },
+    {
+      "id": "S3",
+      "name": "Greenfield Community School (demo)",
+      "type": "public",
+      "lat": 10.5702,
+      "lng": 7.4419
+    },
+    {
+      "id": "S4",
+      "name": "Bright Future Academy (demo)",
+      "type": "private",
+      "lat": 10.5365,
+      "lng": 7.4318
+    },
+    {
+      "id": "S5",
+      "name": "Hilltop Nursery & Primary (demo)",
+      "type": "private",
+      "lat": 10.561,
+      "lng": 7.428
+    }
+  ],
+  "families": [
+    {
+      "id": "F1",
+      "display_name": "Bello family",
+      "school_id": "S1",
+      "lat": 10.544,
+      "lng": 7.4498
+    },
+    {
+      "id": "F2",
+      "display_name": "Okafor family",
+      "school_id": "S1",
+      "lat": 10.5401,
+      "lng": 7.4455
+    },
+    {
+      "id": "F3",
+      "display_name": "Adamu family",
+      "school_id": "S2",
+      "lat": 10.5519,
+      "lng": 7.463
+    },
+    {
+      "id": "F4",
+      "display_name": "Yusuf family",
+      "school_id": "S2",
+      "lat": 10.556,
+      "lng": 7.4581
+    },
+    {
+      "id": "F5",
+      "display_name": "Eze family",
+      "school_id": "S3",
+      "lat": 10.5688,
+      "lng": 7.444
+    },
+    {
+      "id": "F6",
+      "display_name": "Ibrahim family",
+      "school_id": "S3",
+      "lat": 10.5725,
+      "lng": 7.4398
+    },
+    {
+      "id": "F7",
+      "display_name": "Danjuma family",
+      "school_id": "S4",
+      "lat": 10.5372,
+      "lng": 7.4341
+    },
+    {
+      "id": "F8",
+      "display_name": "Musa family",
+      "school_id": "S5",
+      "lat": 10.5598,
+      "lng": 7.4302
+    }
+  ],
+  "demo_parent": {
+    "id": "P1",
+    "display_name": "Aisha Sani",
+    "child": "Musa Sani",
+    "class": "Primary 5",
+    "school_id": "S1",
+    "lat": 10.5435,
+    "lng": 7.448
+  },
+  "book_list": {
+    "school_id": "S1",
+    "class": "Primary 5",
+    "books": [
+      {
+        "title": "Mathematics 5",
+        "subject": "Mathematics",
+        "price": 8500
+      },
+      {
+        "title": "English Studies 5",
+        "subject": "English",
+        "price": 8000
+      },
+      {
+        "title": "Basic Science 5",
+        "subject": "Basic Science",
+        "price": 7000
+      },
+      {
+        "title": "Social Studies 5",
+        "subject": "Social Studies",
+        "price": 6000
+      },
+      {
+        "title": "Civic Education 5",
+        "subject": "Civic",
+        "price": 4500
+      },
+      {
+        "title": "Cultural and Creative Arts 5",
+        "subject": "CCA",
+        "price": 4500
+      },
+      {
+        "title": "Computer Studies 5",
+        "subject": "Computer",
+        "price": 7000
+      },
+      {
+        "title": "Yoruba 5",
+        "subject": "Language",
+        "price": 6000
+      },
+      {
+        "title": "Agricultural Science 5",
+        "subject": "Agric",
+        "price": 6000
+      },
+      {
+        "title": "Home Economics 5",
+        "subject": "Home Econ",
+        "price": 4500
+      }
+    ]
+  },
+  "copies": [
+    {
+      "copy_id": "C001",
+      "title": "Mathematics 5",
+      "class": "Primary 5",
+      "holder_type": "school",
+      "holder_id": "S1",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C002",
+      "title": "Mathematics 5",
+      "class": "Primary 5",
+      "holder_type": "school",
+      "holder_id": "S1",
+      "condition": "fair",
+      "years_left": 2,
+      "status": "available"
+    },
+    {
+      "copy_id": "C003",
+      "title": "English Studies 5",
+      "class": "Primary 5",
+      "holder_type": "family",
+      "holder_id": "F1",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C004",
+      "title": "Basic Science 5",
+      "class": "Primary 5",
+      "holder_type": "school",
+      "holder_id": "S2",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C005",
+      "title": "Social Studies 5",
+      "class": "Primary 5",
+      "holder_type": "family",
+      "holder_id": "F2",
+      "condition": "fair",
+      "years_left": 2,
+      "status": "available"
+    },
+    {
+      "copy_id": "C006",
+      "title": "Civic Education 5",
+      "class": "Primary 5",
+      "holder_type": "family",
+      "holder_id": "F3",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C007",
+      "title": "Cultural and Creative Arts 5",
+      "class": "Primary 5",
+      "holder_type": "school",
+      "holder_id": "S3",
+      "condition": "fair",
+      "years_left": 2,
+      "status": "available"
+    },
+    {
+      "copy_id": "C008",
+      "title": "Home Economics 5",
+      "class": "Primary 5",
+      "holder_type": "family",
+      "holder_id": "F5",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C009",
+      "title": "Basic Science 5",
+      "class": "Primary 5",
+      "holder_type": "family",
+      "holder_id": "F6",
+      "condition": "poor",
+      "years_left": 1,
+      "status": "available"
+    },
+    {
+      "copy_id": "C010",
+      "title": "Mathematics 6",
+      "class": "Primary 6",
+      "holder_type": "school",
+      "holder_id": "S1",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C011",
+      "title": "English Studies 6",
+      "class": "Primary 6",
+      "holder_type": "family",
+      "holder_id": "F4",
+      "condition": "fair",
+      "years_left": 2,
+      "status": "available"
+    },
+    {
+      "copy_id": "C012",
+      "title": "Basic Science 6",
+      "class": "Primary 6",
+      "holder_type": "school",
+      "holder_id": "S2",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C013",
+      "title": "Social Studies 4",
+      "class": "Primary 4",
+      "holder_type": "family",
+      "holder_id": "F7",
+      "condition": "good",
+      "years_left": 3,
+      "status": "available"
+    },
+    {
+      "copy_id": "C014",
+      "title": "Mathematics 4",
+      "class": "Primary 4",
+      "holder_type": "school",
+      "holder_id": "S3",
+      "condition": "fair",
+      "years_left": 2,
+      "status": "available"
+    }
+  ],
+  "expected_bookfinder_result": {
+    "found": 7,
+    "total": 10,
+    "list_total": 62000,
+    "to_pay": 19000,
+    "saved": 43000,
+    "items": [
+      {
+        "title": "Mathematics 5",
+        "found": true,
+        "where": "Your child's school",
+        "distance_km": 0.1,
+        "condition": "good",
+        "pickup": "School office at Sunrise Primary School (demo)",
+        "price_saved": 8500
+      },
+      {
+        "title": "English Studies 5",
+        "found": true,
+        "where": "Family nearby",
+        "distance_km": 0.2,
+        "condition": "good",
+        "pickup": "School office at Sunrise Primary School (demo)",
+        "price_saved": 8000
+      },
+      {
+        "title": "Basic Science 5",
+        "found": true,
+        "where": "Nearby school",
+        "distance_km": 1.7,
+        "condition": "good",
+        "pickup": "School office at Riverside Primary School (demo)",
+        "price_saved": 7000
+      },
+      {
+        "title": "Social Studies 5",
+        "found": true,
+        "where": "Family nearby",
+        "distance_km": 0.5,
+        "condition": "fair",
+        "pickup": "School office at Sunrise Primary School (demo)",
+        "price_saved": 6000
+      },
+      {
+        "title": "Civic Education 5",
+        "found": true,
+        "where": "Family nearby",
+        "distance_km": 1.9,
+        "condition": "good",
+        "pickup": "School office at Riverside Primary School (demo)",
+        "price_saved": 4500
+      },
+      {
+        "title": "Cultural and Creative Arts 5",
+        "found": true,
+        "where": "Nearby school",
+        "distance_km": 3.0,
+        "condition": "fair",
+        "pickup": "School office at Greenfield Community School (demo)",
+        "price_saved": 4500
+      },
+      {
+        "title": "Computer Studies 5",
+        "found": false,
+        "where": "Buy new",
+        "price": 7000
+      },
+      {
+        "title": "Yoruba 5",
+        "found": false,
+        "where": "Buy new",
+        "price": 6000
+      },
+      {
+        "title": "Agricultural Science 5",
+        "found": false,
+        "where": "Buy new",
+        "price": 6000
+      },
+      {
+        "title": "Home Economics 5",
+        "found": true,
+        "where": "Family nearby",
+        "distance_km": 2.8,
+        "condition": "good",
+        "pickup": "School office at Greenfield Community School (demo)",
+        "price_saved": 4500
+      }
+    ]
+  },
+  "school_stock": {
+    "school_id": "S1",
+    "title": "Mathematics 5",
+    "copies": {
+      "good": 120,
+      "fair": 85,
+      "poor": 20
+    },
+    "pupils_now": 140,
+    "pupils_next_year_forecast": 150,
+    "reserve_share": 0.1,
+    "keep_for_next_year": 165,
+    "safe_to_hand_out_today": 40,
+    "rule": "usable copies (good + fair) minus next year's forecast class plus a 10% reserve"
+  }
+}
