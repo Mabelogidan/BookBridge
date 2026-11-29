@@ -6,7 +6,6 @@ import {
   ImageUp,
   ListChecks,
   MapPin,
-  Pencil,
   RotateCcw,
   ShieldCheck,
   X,
@@ -335,10 +334,9 @@ export default function BookFinder({ go }) {
                       type="button"
                       onClick={() => setEditing(row.id)}
                       aria-label={`Fix title: ${row.title}`}
-                      className="flex min-h-[44px] flex-1 items-center gap-2 text-left text-[16px] font-semibold"
+                      className="flex min-h-[44px] flex-1 items-center text-left text-[16px] font-semibold"
                     >
-                      <span>{row.title}</span>
-                      <Pencil size={14} strokeWidth={2.25} className="shrink-0 text-dim" aria-hidden="true" />
+                      {row.title}
                     </button>
                   )}
                   <button
@@ -350,7 +348,7 @@ export default function BookFinder({ go }) {
                     aria-label={`Remove ${row.title}`}
                     className="press grid h-11 w-11 shrink-0 place-items-center rounded-full"
                   >
-                    <X size={18} strokeWidth={2.5} aria-hidden="true" />
+                    <X size={18} strokeWidth={2.25} className="text-dim" aria-hidden="true" />
                   </button>
                 </li>
               ))}
