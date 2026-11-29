@@ -5,7 +5,7 @@
 **Team ImpactX:** Ugochukwu · Mabel · Sowande<br>
 10Alytics Global Hackathon 2026 · Education track · SDG 12 (responsible consumption)
 
-**[Try the live app →](https://bookbridge-nu.vercel.app)** · [Demo video (2 min)](docs/BookBridge-Demo.mp4) · [Pitch deck (PDF)](docs/BookBridge-Deck.pdf) · [Project proposal (PDF)](docs/BookBridge-Project-Proposal.pdf)
+**[Try the live app →](https://bookbridge-nu.vercel.app)** · [Demo video (2 min)](https://youtu.be/E0-67JGbdq8) · [Pitch deck (PDF)](docs/BookBridge-Deck.pdf) · [Project proposal (PDF)](docs/BookBridge-Project-Proposal.pdf)
 
 ![Four screens of the BookBridge app: the home screen, snapping a book list, the result showing 7 of 10 books found nearby, and the school screen showing 40 books safe to hand out](docs/images/app-screens.png)
 
