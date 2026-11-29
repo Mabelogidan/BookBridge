@@ -13,7 +13,7 @@
 
 ## In a nutshell
 
-Every new school year, Nigerian parents get a list of books to buy. For one child, that list can run to tens of thousands of naira.
+Every new school year, Nigerian parents get a list of books to buy. For one child, that list can run to tens of thousands of Naira.
 
 The thing is, a lot of those books already exist. One might be on a shelf at home. Another might be with the family down the road whose child just moved up a class. Some might be locked in the school storeroom. Nobody can see them, so parents buy new, and the old copies go to waste.
 
@@ -55,7 +55,7 @@ And it's a pattern right across the continent. The hackathon's own data shows mo
 
 ![Children in primary against secondary school in the 10 African countries with the steepest drop. In Mozambique, 92% are in primary but only 19% in secondary](charts/4_primary_to_secondary_drop.png)
 
-Nigeria isn't on that last chart because the hackathon file has no secondary figure for it. The World Bank's numbers point the same way: about 90% gross enrolment in primary, against 47% in secondary (2023).
+Nigeria isn't on that last chart because the hackathon file has no secondary figure for it. The World Bank's numbers point the same way: about 90% gross enrollment in primary, against 47% in secondary (2023).
 
 ## 4. The books exist. They just don't get passed on.
 
@@ -142,7 +142,7 @@ The long-term win is bigger still. UNESCO estimates that if a textbook lasts thr
 - **Today:** a web app that runs on any phone. Parents without a smartphone can ask the school office to run BookFinder for them.
 - **Next, WhatsApp.** Parents forward the book list to a BookBridge WhatsApp number and get the matches back in the chat.
 - **After that, USSD** for basic phones with no data. Dial a short code, enter the school code, reserve your books and get a pickup code. Only about a third of Nigerian adults use a smartphone as their main phone, so this one matters.
-- **A pilot in Edo State.** Edo already runs a Book Recycle Programme and asks younger siblings to use their older siblings' books. BookBridge takes that idea beyond the family. For the pilot we'd add a real database and sign-in through the child's school.
+- **A pilot in Edo State.** Edo already runs a Book Recycle Program and asks younger siblings to use their older siblings' books. BookBridge takes that idea beyond the family. For the pilot we'd add a real database and sign-in through the child's school.
 
 ## 10. How we worked with the data
 
@@ -172,7 +172,7 @@ There's more on each file in [`data/README.md`](data/README.md).
 - **Chart 1** uses 2013 because that's the latest national survey of textbooks per pupil. A 2022 audit in Kwara found two primary pupils still sharing every core textbook, so it hasn't gone away.
 - **Chart 3** uses each country's latest year with both figures (2011 to 2024), so the years differ. Nigeria's is 2021, the latest year with a figure for the poorest children finishing primary. Chart 2 is newer (2025), but it counts who attends school, not who finishes.
 - **Chart 4** uses each country's latest year since 2005. Nigeria has no secondary figure in the hackathon file.
-- Completion rates (UNESCO) and enrolment rates (hackathon file) measure different things, so we never compare one with the other.
+- Completion rates (UNESCO) and enrollment rates (hackathon file) measure different things, so we never compare one with the other.
 
 ## 11. Run it yourself
 
