@@ -5,7 +5,7 @@
 **Team ImpactX:** Ugochukwu · Mabel · Sowande<br>
 10Alytics Global Hackathon 2026 · Education track · SDG 12 (responsible consumption)
 
-**[Try the live app →](https://bookbridge-nu.vercel.app)** · [Pitch deck (PDF)](docs/BookBridge-Deck.pdf) · [Project proposal (PDF)](docs/BookBridge-Project-Proposal.pdf)
+**[Try the live app →](https://bookbridge-nu.vercel.app)** · [Demo video (2 min)](docs/BookBridge-Demo.mp4) · [Pitch deck (PDF)](docs/BookBridge-Deck.pdf) · [Project proposal (PDF)](docs/BookBridge-Project-Proposal.pdf)
 
 ![Four screens of the BookBridge app: the home screen, snapping a book list, the result showing 7 of 10 books found nearby, and the school screen showing 40 books safe to hand out](docs/images/app-screens.png)
 
@@ -154,7 +154,6 @@ We wanted anyone to be able to check every number in this README and the deck. H
 | Clean and merge | [`scripts/build_panel.py`](scripts/build_panel.py), [`scripts/merge_sources.py`](scripts/merge_sources.py) | Stacks both sources with a `source` column, keeps the year next to every value, and builds one row per country |
 | Explore | [`notebooks/bookbridge_analysis.ipynb`](notebooks/bookbridge_analysis.ipynb) | Checks the gaps in each file, cleans the hackathon data and works out the numbers behind each chart |
 | Draw the charts | [`scripts/make_charts.py`](scripts/make_charts.py) | Redraws all five charts from the files in `data/`, in the same look as the deck and the app |
-| Click around | [`powerbi/`](powerbi/) | Mabel's Power BI file and the data behind it |
 
 **Where the data comes from:**
 
@@ -204,9 +203,9 @@ app/              the BookBridge app (React + Vite, deployed on Vercel)
 app/sample-data/  made-up demo data for the app
 charts/           the five charts in this README
 data/             hackathon files, UNESCO, World Bank and DHS data (see data/README.md)
-docs/             pitch deck, project proposal and README images
+docs/             pitch deck, project proposal, demo video and README images
 notebooks/        data cleaning and exploration
-powerbi/          Power BI file and the data behind it
+powerbi/          data prepared for our first Power BI charts
 scripts/          download, merge and chart scripts (plus the deck fonts)
 ```
 

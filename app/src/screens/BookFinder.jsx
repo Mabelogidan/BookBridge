@@ -263,7 +263,7 @@ export default function BookFinder({ go }) {
               <img
                 src={photo}
                 alt="Your photo of the book list"
-                className="fade h-full w-full object-cover object-top"
+                className="fade h-full w-full object-contain object-top p-3"
               />
             )}
             <div className="scan-line" aria-hidden="true" />
