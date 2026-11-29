@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+/* Colours and type match the BookBridge pitch deck. */
+@theme {
+  --color-ink: #121412;
+  --color-paper: #f3efe6;
+  --color-accent: #ff5b2e;
+  --color-mute: #8e8c84; /* secondary text on ink, and decoration */
+  --color-dim: #5e5c55; /* secondary text on paper: passes WCAG AA */
+  --color-line: #d6cfbf; /* thin borders on paper */
+  --color-card: #faf7f0;
+  --color-desk: #e2dccd; /* around the phone column on wide screens */
+
+  --font-display: "Anton", "Impact", "Arial Narrow Bold", sans-serif;
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-desk);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  select,
+  a {
+    touch-action: manipulation;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Poster headline: Anton, uppercase, tight. */
+  .display {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    line-height: 0.94;
+    letter-spacing: 0.005em;
+    font-weight: 400;
+  }
+
+  /* Small letter-spaced label, as on the deck slides. */
+  .eyebrow {
+    font-size: 11px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 20px;
+    border-radius: 14px;
+    border: 1.5px solid transparent;
+    font-weight: 800;
+    font-size: 16px;
+    line-height: 1.1;
+    cursor: pointer;
+    transition:
+      transform 150ms ease,
+      background-color 150ms ease,
+      border-color 150ms ease,
+      opacity 150ms ease;
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(1px) scale(0.98);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn-accent {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+  .btn-ink {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .btn-line {
+    background: transparent;
+    border-color: var(--color-ink);
+    color: var(--color-ink);
+  }
+
+  .card {
+    border-radius: 16px;
+    border: 1px solid var(--color-line);
+    background: var(--color-card);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 9px;
+    border-radius: 999px;
+    border: 1px solid var(--color-ink);
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .press {
+    transition:
+      transform 150ms ease,
+      border-color 150ms ease,
+      background-color 150ms ease;
+  }
+  .press:active {
+    transform: scale(0.985);
+  }
+
+  .field {
+    width: 100%;
+    min-height: 48px;
+    border-radius: 12px;
+    border: 1.5px solid var(--color-ink);
+    background: var(--color-card);
+    padding: 0 40px 0 14px;
+    font-weight: 600;
+    font-size: 16px;
+    appearance: none;
+  }
+}
+
+/* Motion: short and quiet. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes scan {
+  from {
+    top: 0;
+  }
+  to {
+    top: calc(100% - 3px);
+  }
+}
+
+.rise {
+  animation: rise 240ms ease both;
+}
+.fade {
+  animation: fade 200ms ease both;
+}
+.sheet-up {
+  animation: sheet-up 220ms ease both;
+}
+.scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 1px rgb(255 91 46 / 0.25);
+  animation: scan 1.2s ease-in-out infinite alternate;
+}
+
+/* The QR scanner library draws its own video element. */
+#qr-region video {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .scan-line {
+    top: 50%;
+  }
+}

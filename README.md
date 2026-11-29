@@ -5,7 +5,7 @@
 **Team ImpactX** · Ugochukwu · Mabel · Sowande
 10Alytics Global Hackathon 2026 · Education track · SDG 12
 
-**Live app:** ⚠️ FILL: paste Sowande's app link here
+**Live app:** https://bookbridge-nu.vercel.app
 **Pitch deck (PDF):** [docs/BookBridge-Deck.pdf](docs/BookBridge-Deck.pdf)
 
 ---
