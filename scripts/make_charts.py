@@ -222,9 +222,9 @@ def chart_demo():
     pay = total - found
     r = demo["expected_bookfinder_result"]
     fig = frame(
-        "ONE PHOTO, TWO-THIRDS OFF THE BOOK BILL",
-        f"Aisha snaps her son's book list. {r['found']} of the {r['total']} books are already nearby, "
-        f"so she pays N{pay:,.0f}, not N{total:,.0f}.",
+        f"SHE PAID N{pay:,.0f}, NOT N{total:,.0f}.",
+        f"Aisha snapped her son's book list. {r['found']} of the {r['total']} books were already nearby, "
+        f"so she only had to buy {r['total'] - r['found']}.",
         "Made-up demo data from app/sample-data/bookbridge_demo_data.json. The N62,000 total matches a real book list "
         "reported by Daily Trust in 2025.",
     )
@@ -237,10 +237,10 @@ def chart_demo():
     ax.text(found + pay / 2, 0, f"N{pay:,.0f}", ha="center", va="center", fontfamily=TITLE_FONT, fontsize=32, color=BONE)
     fig.text(0.05, 0.645, f"Full list: {r['total']} books, N{total:,.0f}", fontsize=13, fontweight="bold", color=INK)
     fig.text(0.05, 0.29, f"{r['found']} books already nearby", fontsize=12, color=ORANGE, fontweight="bold", va="top")
-    fig.text(0.05, 0.235, "Aisha keeps this money", fontsize=11, color=GREY, va="top")
+    fig.text(0.05, 0.235, "Money Aisha kept", fontsize=11, color=GREY, va="top")
     x2 = 0.05 + 0.90 * found / total + 0.01
     fig.text(x2, 0.29, f"{r['total'] - r['found']} books bought new", fontsize=12, color=INK, fontweight="bold", va="top")
-    fig.text(x2, 0.235, "What she still pays", fontsize=11, color=GREY, va="top")
+    fig.text(x2, 0.235, "What she paid", fontsize=11, color=GREY, va="top")
     save(fig, "5_bookfinder_demo.png")
 
 

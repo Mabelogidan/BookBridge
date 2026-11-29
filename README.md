@@ -79,7 +79,7 @@ There are two sides to it: one for parents and one for schools.
 
 Here's what that looks like for one family in our demo:
 
-![Aisha snaps her son's book list. The full list of 10 books costs N62,000. 7 books worth N43,000 are already nearby, so she pays only N19,000 for the 3 she still needs to buy](charts/5_bookfinder_demo.png)
+![She paid N19,000, not N62,000. Aisha snapped her son's book list of 10 books. 7 worth N43,000 were already nearby, so she only had to buy 3](charts/5_bookfinder_demo.png)
 
 **A few things we decided on purpose:**
 
