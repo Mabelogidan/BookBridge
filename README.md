@@ -47,7 +47,7 @@ Books, uniforms and exam fees add up, and the poorest families are the first to 
 
 Only **1 in 7** teenagers from the poorest homes is in secondary school. From the richest homes, it's nearly **8 in 10**.
 
-It starts earlier than that, too. Next to the rest of Africa, Nigeria's poorest children are some of the least likely to even finish primary school:
+It starts earlier than that, too. Even in primary school, the gap between Nigeria's poorest children and everyone else is one of the widest in Africa:
 
 ![The 10 African countries with the widest gap between all children and the poorest in finishing primary school. Nigeria is third: 73% against 34%](charts/3_poorest_gap_africa.png)
 
@@ -55,7 +55,7 @@ And it's a pattern right across the continent. The hackathon's own data shows mo
 
 ![Children in primary against secondary school in the 10 African countries with the steepest drop. In Mozambique, 92% are in primary but only 19% in secondary](charts/4_primary_to_secondary_drop.png)
 
-Nigeria isn't on that last chart because the hackathon file has no secondary figure for it. The World Bank's numbers point the same way: about 90% enrolment in primary, against 47% in secondary (2023).
+Nigeria isn't on that last chart because the hackathon file has no secondary figure for it. The World Bank's numbers point the same way: about 90% gross enrolment in primary, against 47% in secondary (2023).
 
 ## 4. The books exist. They just don't get passed on.
 
