@@ -1,104 +1,214 @@
 # BookBridge: find before you buy
 
-**BookBridge is a web app that helps Nigerian families and schools pass used school books on to the next child, so parents spend less and more pupils get books.**
+**Before you buy a school book, check if one is already sitting nearby. BookBridge helps Nigerian parents and schools pass used books on to the next child.**
 
-**Team ImpactX** · Ugochukwu · Mabel · Sowande
-10Alytics Global Hackathon 2026 · Education track · SDG 12
+**Team ImpactX:** Ugochukwu · Mabel · Sowande<br>
+10Alytics Global Hackathon 2026 · Education track · SDG 12 (responsible consumption)
 
-**Live app:** https://bookbridge-nu.vercel.app
-**Pitch deck (PDF):** [docs/BookBridge-Deck.pdf](docs/BookBridge-Deck.pdf)
+**[Try the live app →](https://bookbridge-nu.vercel.app)** · [Pitch deck (PDF)](docs/BookBridge-Deck.pdf) · [Project proposal (PDF)](docs/BookBridge-Project-Proposal.pdf)
+
+![Four screens of the BookBridge app: the home screen, snapping a book list, the result showing 7 of 10 books found nearby, and the school screen showing 40 books safe to hand out](docs/images/app-screens.png)
 
 ---
 
-## The problem
-One Nigerian father was asked to pay **N62,000 (about US$45)** for a single child's books, many of them books another child had just finished with. In a Minna public school, one textbook had to be shared by **86 pupils**. The books exist, but they do not get passed on, and the poorest children fall out of school first.
+## In a nutshell
 
-## What the app does
+Every new school year, Nigerian parents get a list of books to buy. For one child, that list can run to tens of thousands of naira.
 
-**For parents: BookFinder ("find before you buy").** A parent photographs the school's book list. AI reads each title and checks it against Nigeria's approved list. BookFinder then looks for copies that already exist: spares in the school store, nearby families whose child just moved up a class, and nearby schools with extra copies. The parent buys only what is missing. In our demo, 7 of 10 books are found, so the parent pays about N19,000 instead of N62,000.
+The thing is, a lot of those books already exist. One might be on a shelf at home. Another might be with the family down the road whose child just moved up a class. Some might be locked in the school storeroom. Nobody can see them, so parents buy new, and the old copies go to waste.
 
-**For schools.** Teachers scan the government QR code on a book, AI rates its condition, and a forecast tells the head teacher how many books are safe to hand out today and still leave enough for next year. At the end of the year, books are collected and passed to the next class, and spares go to nearby schools that are short.
+BookBridge puts those books where people can see them. A parent snaps the book list, and the app shows what's already nearby. A school sees how many books it can safely hand out, and passes them on at the end of the year.
 
-> All schools, families and book copies in the demo are **made-up sample data**.
+Below is how we got here: the problem, what the numbers say, what we built and what it could change.
 
-## What already exists
+---
 
-- **SwapKitabu** (Kenya): book swaps between families.
-- **Booktracks** (US): school book tracking.
-- **Track-and-Trace / HOPE-EDU** (Nigeria): follows new books from the printer to the school.
-- **BookMend** (Lagos): a second-hand book exchange and buy-back for secondary pupils, at walk-in hubs.
+## 1. It starts with a book list
 
-What BookBridge adds: it works through schools, matches a parent's whole book list in one photo, and tells a school how many books it can safely release.
+In 2025, a Nigerian father told Daily Trust that the book list for **one child** came to **N62,000 (about US$45)**. Plenty of the books on it were ones another child had only just finished with.
 
-## Roadmap
+That's not unusual. After school fees, books are the biggest school cost Nigerian families face, more than uniforms or food. And when parents take a child out of school, cost is the reason they give most often.
 
-- **Now:** web app on any phone (BookFinder for parents, school screen for teachers). The school office can run BookFinder for parents without a phone.
-- **Next:** WhatsApp. Parents forward the school's book list to the BookBridge WhatsApp number and get the matches back in the chat (WhatsApp Business Platform).
-- **Then:** USSD for basic phones with no data, e.g. dial \*xyz#, enter the school code, reserve books, get a pickup code (via a provider such as Africa's Talking).
-- **Pilot:** a real database (Supabase), sign-in through the child's school, and a pilot in Edo State.
+## 2. Paying doesn't even mean every child gets a book
 
-## The three charts
+You'd hope public schools would fill the gap. They don't. A teacher in Minna told Daily Trust she has **one textbook for 86 pupils**. She buys extra copies with her own money.
 
-**Chart A: Many children enrol in primary school, far fewer in secondary.**
-![Chart A](charts/A_primary_to_secondary_drop.png)
-In the 12 African countries with the biggest drop, net enrolment falls by roughly 45 to 75 points between primary and secondary school, for girls and boys alike. Nigeria has no secondary figure in this file.
+Zoom out and it's the same picture:
 
-Nigeria isn't on this chart, but World Bank figures show 90% gross enrolment in primary against 47% in secondary (2023), a drop of about 43 points.
+![Picture a class of 100 pupils in a Nigerian public primary school: 34 have an English textbook and 29 have a maths textbook](charts/1_textbooks_per_pupil.png)
 
-**Chart B: Nigeria, the poorest fall out first.**
-![Chart B](charts/B_nigeria_primary_completion.png)
-In 2021, 73% of all Nigerian children finished primary school, against only 34% of the poorest 20%.
+The government wants one textbook for every pupil. The last national survey found about one in three.
 
-The newest survey (Nigeria DHS 2025) shows the gap is still there: only 14% of the poorest secondary-age children attend secondary school, against 78% of the richest. The deck uses these 2025 figures on slide 6.
+## 3. The poorest kids are the first to drop out
 
-**Chart C: Where the poorest children are left furthest behind.**
-![Chart C](charts/C_poorest_gap_africa.png)
-Nigeria has the third-biggest gap in Africa (about 39 points), behind Angola and Cameroon, which is why reusable books matter most for the poorest families.
+Books, uniforms and exam fees add up, and the poorest families are the first to give up. Nigeria's newest household survey, from 2025, shows just how big the gap is:
 
-The charts were built in Power BI from `powerbi/BookBridge_PowerBI_data.xlsx`
+![Out of every 100 Nigerian teenagers, how many are in secondary school: 14 from the poorest homes, rising to 78 from the richest](charts/2_poorest_shut_out_nigeria.png)
 
-## Impact assessment
+Only **1 in 7** teenagers from the poorest homes is in secondary school. From the richest homes, it's nearly **8 in 10**.
 
-BookBridge creates impact in one simple way: **every book that is passed on is a book that doesn't need to be bought or printed again.** That saves families money and avoids the paper and carbon of printing a new copy.
+It starts earlier than that, too. Next to the rest of Africa, Nigeria's poorest children are some of the least likely to even finish primary school:
 
-### What one reused book saves
+![The 10 African countries with the widest gap between all children and the poorest in finishing primary school. Nigeria is third: 73% against 34%](charts/3_poorest_gap_africa.png)
 
-| Measure | Saving per book passed on | How we got it |
+And it's a pattern right across the continent. The hackathon's own data shows most children start primary school, but far fewer make it to secondary:
+
+![Children in primary against secondary school in the 10 African countries with the steepest drop. In Mozambique, 92% are in primary but only 19% in secondary](charts/4_primary_to_secondary_drop.png)
+
+Nigeria isn't on that last chart because the hackathon file has no secondary figure for it. The World Bank's numbers point the same way: about 90% enrolment in primary, against 47% in secondary (2023).
+
+## 4. The books exist. They just don't get passed on.
+
+This is the part that surprised us. It isn't only that there aren't enough books. It's that the books we already have get wasted:
+
+- **Thrown away.** Some books are printed to be written in, so nobody can use them again.
+- **Worn out.** A survey of 60 schools in Kaduna found books falling apart early because they're stored badly.
+- **Locked away.** Schools hold new books back for fear they'll get damaged. In 2026, a UBEC official had to tell schools to stop keeping new books in libraries. In Edo, a warehouse of federal textbooks was held back from schools until December 2024.
+
+Families already hand books down from older to younger siblings. A lot of us grew up with our big brother's or sister's books. But it stops at the front door. If your child is the eldest, you buy new, even when the child next door has just finished with the same book.
+
+And the timing couldn't be better. In 2026, the government said approved textbooks must be **built to last four to six years and stay in use for at least three**, and every approved book now has a **QR code**. The rule is there. What's missing is an easy way to keep books moving.
+
+## 5. So we built BookBridge
+
+There are two sides to it: one for parents and one for schools.
+
+**For parents, there's BookFinder.** Take a photo of the school's book list. The app reads each title right there in the browser, then looks for copies that already exist: first at your child's school, then with families nearby whose child just moved up, then at nearby schools with spares. You reserve what it finds, collect it from the school office, and only buy what's left.
+
+**For schools, it's about knowing what you can give out.** A teacher scans the QR code on a book and marks it good, fair or poor. The app works out how many books are **safe to hand out today** while still keeping enough for next year's class. At the end of the year, one tap passes the books on to the next class.
+
+Here's what that looks like for one family in our demo:
+
+![Aisha snaps her son's book list. The full list of 10 books costs N62,000. 7 books worth N43,000 are already nearby, so she pays only N19,000 for the 3 she still needs to buy](charts/5_bookfinder_demo.png)
+
+**A few things we decided on purpose:**
+
+- **No addresses, ever.** The app never shows where a family lives, only how far away the book is. Pickup is always at the school office.
+- **The teacher judges the condition.** We don't pretend an algorithm can tell how worn a book is. The teacher picks the rating.
+- **Everything goes through the school.** Schools already hand out books and know the families, so nobody is trading with strangers.
+
+> Every school, family and book in the demo is **made up**.
+
+## 6. Try it yourself (two minutes)
+
+Open **[bookbridge-nu.vercel.app](https://bookbridge-nu.vercel.app)** on your phone, or make your browser window narrow.
+
+1. Tap **I'm a parent**, then **Use sample list**. (Or snap the [sample book list](app/sample-data/demo_book_list.png) with your camera.)
+2. Tap **Find these books**. You'll see **7 of 10 found**: pay N19,000, not N62,000.
+3. Go back and tap **I'm a school**. The big number says **40 books are safe to hand out today**.
+4. Tap **Scan a book**, give it a rating, then try **Pass books to the next class**.
+
+There's a fuller walkthrough in [app/README.md](app/README.md).
+
+## 7. What it could change
+
+It comes down to one idea: **every book that gets passed on is a book nobody has to buy or print again.**
+
+| Every book passed on | Roughly | Where the number comes from |
 | --- | --- | --- |
-| Money for a family | about N6,000 (about US$4.50) | One father's list for one child came to N62,000 for about 10 books ([Daily Trust, 2025](https://dailytrust.com/schools-resume-amid-biting-economy/)), so about N6,200 a book |
-| Carbon | about 2.7 kg CO2e | A peer-reviewed study of a paperback book found 2.71 kg CO2e per copy from making the paper and printing it ([Wells et al., *Journal of Industrial Ecology*, 2012](https://ideas.repec.org/a/bla/inecol/v16y2012i2p212-222.html)) |
+| Money a family keeps | **N6,000 (US$4.50)** | The real N62,000 list covered about 10 books, so about N6,200 a book ([Daily Trust, 2025](https://dailytrust.com/schools-resume-amid-biting-economy/)) |
+| Carbon not released | **2.7 kg CO2e** | A peer-reviewed study found it takes 2.71 kg CO2e to make and print one paperback ([Wells et al., *Journal of Industrial Ecology*, 2012](https://ideas.repec.org/a/bla/inecol/v16y2012i2p212-222.html)) |
 
-### What a pilot could save
+Here's what that could add up to. These are **scenarios, not results**. A pilot is how we'd find the real numbers.
 
-These are **scenarios, not results**. The numbers depend on the assumptions shown, and the pilot is how we'd measure the real ones.
-
-| Scenario | Assumptions | Books not reprinted | Carbon avoided | Money kept by families |
+| Scenario | What we assumed | Books not reprinted | Carbon avoided | Money saved |
 | --- | --- | --- | --- | --- |
-| One school | 1,000 pupils, 10 books each, half passed on to the next class | 5,000 a year | about 13.5 tonnes CO2e | about N31 million (about US$22,500) |
-| Nigeria's public schools | UBEC handed out about 129 million textbooks over five years (2010–2014), about 26 million a year ([Daily Trust](https://dailytrust.com/ubec-distributes-129m-textbooks-to-pupils/)). BookBridge keeps 1 in 10 of those in use one extra year | about 2.6 million a year | about 7,000 tonnes CO2e a year | Saved by government and donors, who could put the money into more books for schools that have none |
+| One school | 1,000 pupils, 10 books each, half passed on to the next class | 5,000 a year | about 13.5 tonnes CO2e | about N31 million (US$22,500), kept by families |
+| Nigeria's public schools | UBEC handed out about 129 million textbooks over five years (2010–2014), about 26 million a year ([Daily Trust](https://dailytrust.com/ubec-distributes-129m-textbooks-to-pupils/)). BookBridge keeps 1 in 10 in use for one extra year | about 2.6 million a year | about 7,000 tonnes CO2e a year | Money the government and donors can spend on books for schools that have none |
 
-### What we would measure in the pilot
+The long-term win is bigger still. UNESCO estimates that if a textbook lasts three years instead of one, its yearly cost per pupil falls by more than two-thirds.
 
-- **Books passed on:** copies handed from one child to the next, logged in the app
-- **Share of each book list found nearby:** how much of a family's list BookFinder covers
-- **Money saved per family:** naira not spent on new books
-- **Book life:** how many years each copy stays in use, which is what the government's reuse policy needs
-- **Carbon avoided:** books passed on × 2.7 kg CO2e
+**In a pilot, we'd measure:** how many books get passed on, how much of each book list is found nearby, how much each family saves, how many years each copy stays in use (the number the government's policy cares about), and the carbon avoided (books passed on × 2.7 kg).
 
-### Limits
+**A word of caution on these numbers:** the carbon figure comes from one North American study, and Nigerian textbooks may be heavier or lighter. The N6,000 is an average from one real list, and prices change by school, state and title. The national scenario uses UBEC's 2010–2014 total because it's the most recent one we could find.
 
-- The carbon figure comes from one North American paperback study. Nigerian textbooks may be lighter or heavier, so treat 2.7 kg as an estimate.
-- The N6,000 per book is an average from one real book list. Real prices vary by school, state and title.
-- The national scenario uses UBEC's 2010–2014 figures, the most recent total we found.
+## 8. Who else is working on this
 
-## Pilot
-We'd pilot in **Edo State**, which already runs a Book Recycle Programme and a sibling-reuse rule. BookBridge is the tool that makes that policy work at scale.
+- **BookMend** (Lagos) runs walk-in hubs where secondary pupils swap and sell back used books.
+- **SwapKitabu** (Kenya) helps families swap books.
+- **Booktracks** (US) helps schools keep track of their books.
+- **Track-and-Trace / HOPE-EDU** (Nigeria) follows new books from the printer to the school.
+
+**What BookBridge adds:** it works through schools, it matches a parent's whole book list from a single photo, and it tells a school how many books it can safely let go. In a way, it picks up where Track-and-Trace stops, once the book reaches the school.
+
+## 9. What's next
+
+- **Today:** a web app that runs on any phone. Parents without a smartphone can ask the school office to run BookFinder for them.
+- **Next, WhatsApp.** Parents forward the book list to a BookBridge WhatsApp number and get the matches back in the chat.
+- **After that, USSD** for basic phones with no data. Dial a short code, enter the school code, reserve your books and get a pickup code. Only about a third of Nigerian adults use a smartphone as their main phone, so this one matters.
+- **A pilot in Edo State.** Edo already runs a Book Recycle Programme and asks younger siblings to use their older siblings' books. BookBridge takes that idea beyond the family. For the pilot we'd add a real database and sign-in through the child's school.
+
+## 10. How we worked with the data
+
+We wanted anyone to be able to check every number in this README and the deck. Here's the trail:
+
+| Step | Where | What it does |
+| --- | --- | --- |
+| Get the data | [`scripts/fetch_unesco.py`](scripts/fetch_unesco.py), [`scripts/fetch_worldbank.py`](scripts/fetch_worldbank.py) | Downloads completion rates, enrolment, spending and more from the UNESCO and World Bank public APIs |
+| Clean and merge | [`scripts/build_panel.py`](scripts/build_panel.py), [`scripts/merge_sources.py`](scripts/merge_sources.py) | Stacks both sources with a `source` column, keeps the year next to every value, and builds one row per country |
+| Explore | [`notebooks/bookbridge_analysis.ipynb`](notebooks/bookbridge_analysis.ipynb) | Checks the gaps in each file, cleans the hackathon data and works out the numbers behind each chart |
+| Draw the charts | [`scripts/make_charts.py`](scripts/make_charts.py) | Redraws all five charts from the files in `data/`, in the same look as the deck and the app |
+| Click around | [`powerbi/`](powerbi/) | Mabel's Power BI file and the data behind it |
+
+**Where the data comes from:**
+
+- **The hackathon dataset:** four Our World in Data files in [`data/hackathon/`](data/hackathon/). Chart 4 comes straight from `gender_edu_gap.csv`.
+- **UNESCO Institute for Statistics:** completion rates, including for the poorest children (chart 3).
+- **World Bank:** World Development Indicators and Human Capital data.
+- **Nigeria Demographic and Health Survey 2025:** who's in school, by how well off the family is (chart 2). It's saved in [`data/raw/dhs/`](data/raw/dhs/).
+- **Reports and news articles:** all listed under [Sources](#sources).
+
+There's more on each file in [`data/README.md`](data/README.md).
+
+**Worth knowing:**
+
+- The app runs on **made-up demo data**. A real pilot needs real school and family data.
+- **Chart 1** uses 2013 because that's the latest national survey of textbooks per pupil. A 2022 audit in Kwara found two primary pupils still sharing every core textbook, so it hasn't gone away.
+- **Chart 3** uses each country's latest year with both figures (2011 to 2024), so the years differ. Nigeria's is 2021, the latest year with a figure for the poorest children finishing primary. Chart 2 is newer (2025), but it counts who attends school, not who finishes.
+- **Chart 4** uses each country's latest year since 2005. Nigeria has no secondary figure in the hackathon file.
+- Completion rates (UNESCO) and enrolment rates (hackathon file) measure different things, so we never compare one with the other.
+
+## 11. Run it yourself
+
+**The app** (needs Node.js 20 or newer):
+
+```bash
+cd app
+npm install
+npm run dev      # open the address it prints, usually http://localhost:5173
+npm run check    # checks both rules: 7 of 10 found, pay N19,000; 40 books safe to hand out
+```
+
+It's deployed on **Vercel** with the root directory set to `app`, and Vercel picks up the Vite build on its own. There's no backend, no sign-in and no API key, so there are no secrets in this repo. The deployment steps are in [app/README.md](app/README.md).
+
+**The analysis** (needs Python 3.10 or newer):
+
+```bash
+pip install -r requirements.txt
+python scripts/make_charts.py                    # redraws the five charts in charts/
+jupyter lab notebooks/bookbridge_analysis.ipynb  # the data exploration notebook
+```
+
+To pull fresh data, run the `fetch_*.py` scripts, then `build_panel.py` and `merge_sources.py`.
+
+**What's where:**
+
+```
+app/              the BookBridge app (React + Vite, deployed on Vercel)
+app/sample-data/  made-up demo data for the app
+charts/           the five charts in this README
+data/             hackathon files, UNESCO, World Bank and DHS data (see data/README.md)
+docs/             pitch deck, project proposal and README images
+notebooks/        data cleaning and exploration
+powerbi/          Power BI file and the data behind it
+scripts/          download, merge and chart scripts (plus the deck fonts)
+```
 
 ## Sources
-- **Hackathon data:** four Our World in Data files in `data/hackathon/` (enrolment by gender, out-of-school children, learning-adjusted years of school, adult education share).
-- **UNESCO Institute for Statistics (UIS):** completion rates by country and by wealth group. Downloaded 28 November 2026 (see `data/README.md` and `scripts/`).
-- **World Bank:** World Development Indicators and Human Capital data (same download).
-- **News and research articles:**
+
+**Data:** the hackathon's four Our World in Data files; UNESCO Institute for Statistics and World Bank data (downloaded 28 November 2026, see [`data/README.md`](data/README.md)); and the Nigeria DHS 2025 through the [DHS Program API](https://api.dhsprogram.com/rest/dhs/data?countryIds=NG&indicatorIds=ED_NARP_B_BTH,ED_NARS_B_BTH&breakdown=all&surveyYearStart=2024&f=html).
+
+**Reports and articles:**
 
 | Fact | Source |
 |---|---|
@@ -135,38 +245,10 @@ We'd pilot in **Edo State**, which already runs a Book Recycle Programme and a s
 | Only about 34% of Nigerian adults use a smartphone as their main phone (62% urban, 28% rural) | [M-KOPA, citing Global Findex 2025 and GSMA](https://www.m-kopa.com/blog/smartphone-penetration-rates-across-kenya-nigeria-ghana-uganda-and-south-africa) |
 | Losses in school storage and books not being used are a bigger problem than printing costs | Tony Read, *Where Have All the Textbooks Gone?*, World Bank, 2015 |
 
-## Limits
-- The app runs on **made-up demo data**. A real pilot needs real school and family data.
-- Charts B and C use **2021** for Nigeria because that is the latest year with a poorest-20% figure. Nigeria's all-children completion rate reached about 77% in 2024, but no newer poorest-20% figure exists.
-- Chart C compares countries using the latest year each has (2011 to 2024), so years differ.
-- Chart A: Nigeria has no secondary enrolment figure in the hackathon file. The chart uses each country's latest year since 2005.
-- Completion rates (UNESCO) and enrolment rates (hackathon file) measure different things and should not be compared with each other.
-
-## Repository layout
-```
-app/              the BookBridge app (Sowande)
-app/sample-data/  made-up demo data for the app (see README-sample-data.md)
-charts/           the three charts (A, B, C)
-data/             hackathon files, UNESCO and World Bank data (see data/README.md)
-docs/             pitch deck and project proposal (PDF)
-notebooks/        analysis notebook: data cleaning, EDA and the numbers behind the three charts
-powerbi/          Power BI file and the data behind the charts
-scripts/          Python scripts that download and merge the UNESCO and World Bank data
-```
-
-## Run the analysis
-The notebook needs Python 3.10 or newer. With [uv](https://docs.astral.sh/uv/):
-```bash
-uv run --with-requirements requirements.txt jupyter lab notebooks/bookbridge_analysis.ipynb
-```
-Or with pip:
-```bash
-pip install -r requirements.txt
-jupyter lab notebooks/bookbridge_analysis.ipynb
-```
-To refresh the data, run the `fetch_*.py` scripts in `scripts/` to download the raw files, then `build_panel.py` and `merge_sources.py` to rebuild `data/processed/`.
-
-**Run or deploy the app:** see [app/README.md](app/README.md). To run it locally: `cd app`, `npm install`, `npm run dev`. It is deployed on Vercel with the root directory set to `app`, and needs no API keys.
-
 ## Team
-**Ugochukwu** (pitch and lead) · **Mabel** (data and repository) · **Sowande** (app and demo)
+
+- **Ugochukwu:** pitch, deck and project lead
+- **Mabel:** data, charts and this repository
+- **Sowande:** the app and the demo video
+
+We built this over one weekend for the 10Alytics Global Hackathon 2026.

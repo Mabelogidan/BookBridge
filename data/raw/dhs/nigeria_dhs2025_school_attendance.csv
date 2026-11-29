@@ -1,0 +1,17 @@
+survey,indicator_id,indicator,group_type,group,value_pct
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Total,Total,53.4
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Residence,Urban,65.4
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Residence,Rural,44.1
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Wealth quintile,Lowest,23.3
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Wealth quintile,Second,46.4
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Wealth quintile,Middle,64.7
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Wealth quintile,Fourth,73.6
+NG2025DHS,ED_NARP_B_BTH,Net primary school attendance rate: Total,Wealth quintile,Highest,69.9
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Total,Total,52.1
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Residence,Urban,66
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Residence,Rural,38.7
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Wealth quintile,Lowest,14.1
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Wealth quintile,Second,35.9
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Wealth quintile,Middle,57.9
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Wealth quintile,Fourth,73.6
+NG2025DHS,ED_NARS_B_BTH,Net secondary school attendance rate: Total,Wealth quintile,Highest,78.3
