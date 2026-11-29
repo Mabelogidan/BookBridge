@@ -15,6 +15,7 @@ import { findBooks, matchesExpected } from '../lib/bookfinder.js'
 import { matchTitles } from '../lib/titles.js'
 import { prepareImage, readText, warmUpOcr } from '../lib/ocr.js'
 import { cap, naira } from '../lib/format.js'
+import ComingNext from './ComingNext.jsx'
 import {
   ImpactStrip,
   Select,
@@ -505,6 +506,9 @@ export default function BookFinder({ go }) {
 
           <div className="mt-7">
             <ImpactStrip />
+          </div>
+          <div className="mt-7">
+            <ComingNext />
           </div>
           <button type="button" className="btn btn-line mt-4 w-full" onClick={startAgain}>
             <RotateCcw size={18} strokeWidth={2.5} aria-hidden="true" />

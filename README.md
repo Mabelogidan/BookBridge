@@ -30,6 +30,13 @@ One Nigerian father was asked to pay **N62,000 (about US$45)** for a single chil
 
 What BookBridge adds: it works through schools, matches a parent's whole book list in one photo, and tells a school how many books it can safely release.
 
+## Roadmap
+
+- **Now:** web app on any phone (BookFinder for parents, school screen for teachers). The school office can run BookFinder for parents without a phone.
+- **Next:** WhatsApp. Parents forward the school's book list to the BookBridge WhatsApp number and get the matches back in the chat (WhatsApp Business Platform).
+- **Then:** USSD for basic phones with no data, e.g. dial \*xyz#, enter the school code, reserve books, get a pickup code (via a provider such as Africa's Talking).
+- **Pilot:** a real database (Supabase), sign-in through the child's school, and a pilot in Edo State.
+
 ## The three charts
 
 **Chart A: Many children enrol in primary school, far fewer in secondary.**
