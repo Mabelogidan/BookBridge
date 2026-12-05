@@ -3,6 +3,7 @@
 import { readFileSync } from 'node:fs'
 import { findBooks, matchesExpected } from '../src/lib/bookfinder.js'
 import { safeToHandOut } from '../src/lib/school.js'
+import { matchTitles } from '../src/lib/titles.js'
 
 const data = JSON.parse(
   readFileSync(new URL('../sample-data/bookbridge_demo_data.json', import.meta.url), 'utf8'),
@@ -33,5 +34,13 @@ check(
 
 const leak = result.items.some((i) => 'lat' in i || 'lng' in i)
 check('No locations in BookFinder results', !leak)
+
+// Photo reader: lines as Tesseract really reads them from phone photos.
+const read = (text) => matchTitles(text, titles)
+check('Reads a plain numbered line', read('1. Mathematics 5 N8,500').join() === 'Mathematics 5')
+check('Reads past dot leaders', read('4) Civic Education 5 ........cccoovv N4,500').join() === 'Civic Education 5')
+check('Reads past misread dots and a smudged price', read('4) Social Studies 5 sess ssssssssnn ns. NG,000').join() === 'Social Studies 5')
+check("Ignores another class's list", read('1. Mathematics 4 N8,500\n2. English Studies 4 N8,000').length === 0)
+check('Ignores lines that are not books', read('SUNRISE PRIMARY SCHOOL\nSchool bag\nMathematical set\nTotal N62,000').length === 0)
 
 process.exit(failed ? 1 : 0)

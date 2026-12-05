@@ -1,6 +1,9 @@
 // Reads text from a photo in the browser with Tesseract.js.
 // The library and its English language data are loaded the first time they
-// are needed, then reused.
+// are needed, then reused. Before reading, a copy of the photo has its light
+// evened out (see flatten.js); the photo shown on screen is left as it is.
+
+import { flattenCanvas } from './flatten.js'
 
 let workerPromise = null
 let onProgress = null
@@ -28,12 +31,26 @@ const withTimeout = (promise, ms) =>
     new Promise((_, reject) => setTimeout(() => reject(new Error('Reading took too long')), ms)),
   ])
 
+/** A flattened copy of a canvas for reading. Anything else is read as it is. */
+function forReading(image) {
+  if (typeof HTMLCanvasElement === 'undefined' || !(image instanceof HTMLCanvasElement)) return image
+  try {
+    const copy = document.createElement('canvas')
+    copy.width = image.width
+    copy.height = image.height
+    copy.getContext('2d').drawImage(image, 0, 0)
+    return flattenCanvas(copy)
+  } catch {
+    return image
+  }
+}
+
 /** Read the text in an image (canvas, file or URL). */
 export async function readText(image, progress) {
   onProgress = progress
   try {
     const worker = await withTimeout(warmUpOcr(), 45000)
-    const { data } = await withTimeout(worker.recognize(image), 45000)
+    const { data } = await withTimeout(worker.recognize(forReading(image)), 45000)
     return data.text || ''
   } finally {
     onProgress = null
